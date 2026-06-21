@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/survey.db
+.env
+*.egg-info/
+dist/
+build/
